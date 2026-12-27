@@ -55,17 +55,19 @@ nav a:hover{color:#fff}
 @media(max-width:760px){nav a:not(.nav-cta){display:none}}
 .nav-cta{background:var(--aqua);color:var(--navy)!important;padding:9px 16px;border-radius:999px}
 /* hero */
-.hero{background:radial-gradient(circle at 76% 46%,#15A89B 0,#0E6F6B 24%,#0B3440 46%,var(--navy) 68%);color:#fff;padding:0;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:24px;align-items:end;padding-top:120px}
-.hero .copy{padding-bottom:80px;align-self:center}
+.hero{background:radial-gradient(circle at 74% 52%,#15A89B 0,#0E6F6B 22%,#0B3440 44%,var(--navy) 66%);color:#fff;padding:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:48px;align-items:center;padding-top:124px;padding-bottom:84px}
+.hero .copy{align-self:center}
 .hero .kicker{color:var(--aqua)}
-.hero h1{font-size:clamp(46px,6.4vw,90px);margin-top:14px}
+.hero h1{font-size:clamp(44px,5.6vw,82px);margin-top:14px}
 .hero h1 em{font-style:normal;color:var(--aqua)}
 .hero .lede{color:#C9D6DD;margin:22px 0 30px}
 .listen{display:flex;flex-wrap:wrap;gap:12px}
-.hero .me img{max-width:430px;margin-left:auto}
+.hero .photo{position:relative}
+.hero .photo img{width:100%;height:auto;border-radius:22px;box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.hero .photo .badge{position:absolute;right:-14px;top:-18px;background:var(--aqua);color:var(--navy);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:12px 18px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.3)}
 .hero .note{margin-top:22px;font-size:14px;color:#9FB2BD}
-@media(max-width:820px){.hero{background:radial-gradient(circle at 50% 85%,#15A89B 0,#0E6F6B 22%,#0B3440 42%,var(--navy) 62%)}.hero .wrap{grid-template-columns:1fr;padding-top:100px;gap:0}.hero .copy{padding-bottom:20px}.hero .me img{max-width:280px;margin:0 auto}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding-top:100px;padding-bottom:64px;gap:40px}.hero .photo .badge{right:12px;top:-16px}}
 /* latest */
 .latest{background:var(--navy);color:#fff;padding:64px 0}
 .latest .card{display:grid;grid-template-columns:200px 1fr;gap:34px;align-items:center;background:var(--navy-2);border:1px solid rgba(46,230,197,.3);border-radius:20px;padding:28px}
@@ -160,7 +162,7 @@ footer .fine{border-top:1px solid #1C2E3E;margin-top:40px;padding-top:22px;font-
       </div>
       <p class="note">New episodes every Tuesday · 150+ episodes</p>
     </div>
-    <div class="me"><img src="/assets/img/brad-hero.webp" alt="Brad Davidson, host of Your Ultimate Comeback" width="640" height="1031"></div>
+    <div class="photo"><img src="/assets/img/hosts-hero.jpg" alt="Your Ultimate Comeback hosts Raquel Perry and Brad Davidson" width="1344" height="896"><span class="badge">With Brad &amp; Raquel</span></div>
   </div>
 </section>
 
