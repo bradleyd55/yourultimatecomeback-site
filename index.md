@@ -11,7 +11,7 @@ Midlife isn't the decline. It's the comeback. A weekly podcast for busy people o
 
 ## Free: Your Ultimate Comeback Blueprint
 
-The 7 rules Brad uses to get energy and strength back after 40. Free, no email needed: https://www.braddavidson.com/comeback
+The 7 rules we use to get energy and strength back after 40. Free, no email needed: https://www.braddavidson.com/comeback
 
 ## Work with Brad
 
@@ -23,7 +23,7 @@ The 7 rules Brad uses to get energy and strength back after 40. Free, no email n
 ## Hosts
 
 - **Brad Davidson**, The Comeback Coach: performance coach to NFL, MLB, PGA, LIV Golf and NCAA athletes; author of *The Stark Naked 21 Day Metabolic Reset* (HarperOne); co-owner of The Weight Room and the Ikaria Method. https://www.braddavidson.com
-- **Raquel Perry**, co-host: about 40 years in the fitness industry, focused on midlife and older exercisers.
+- **Raquel Perry**, co-host: over 40 years in the fitness industry, focused on midlife and older exercisers. Teaches yoga at Ra Yoga: https://rayoga.com/class-schedule/ · Instagram: https://www.instagram.com/thefitnessstalker/
 
 ## Ask Brad
 
