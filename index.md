@@ -28,3 +28,9 @@ The 7 rules we use to get energy and strength back after 40. Free, no email need
 ## Ask Brad
 
 Email a question for the show to brad@braddavidson.com, or DM https://www.instagram.com/fitnesscoachbrad/
+
+## More
+
+- [About the show](https://www.yourultimatecomebackpodcast.com/about/)
+- [Contact](https://www.yourultimatecomebackpodcast.com/contact/)
+- [Privacy policy](https://www.yourultimatecomebackpodcast.com/privacy/)

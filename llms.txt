@@ -11,6 +11,9 @@
 ## Main pages
 
 - [Home (Markdown)](https://www.yourultimatecomebackpodcast.com/index.md): the show, how to listen, and ways to work with Brad
+- [About (Markdown)](https://www.yourultimatecomebackpodcast.com/about/index.md): what the show covers and who hosts it
+- [Contact (Markdown)](https://www.yourultimatecomebackpodcast.com/contact/index.md): how to reach the show
+- [Privacy (Markdown)](https://www.yourultimatecomebackpodcast.com/privacy/index.md): what the site collects
 - [Apple Podcasts](https://podcasts.apple.com/us/podcast/id1539460928)
 - [RSS feed](https://feeds.buzzsprout.com/1449706.rss)
 - [Free Comeback Blueprint](https://www.braddavidson.com/comeback)
