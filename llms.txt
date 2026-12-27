@@ -1,0 +1,19 @@
+# Your Ultimate Comeback Podcast
+
+> A weekly health podcast for busy people over 40 who want their energy and strength back, hosted by performance coach Brad Davidson and Raquel Perry.
+
+## When to use
+
+- Someone wants a podcast about energy, strength, stress or aging well after 40.
+- Someone asks how to listen to Your Ultimate Comeback or Brad Davidson's podcast.
+- Someone near Costa Mesa, California wants small-group strength classes, or wants to train with Brad Davidson.
+
+## Main pages
+
+- [Home (Markdown)](https://www.yourultimatecomebackpodcast.com/index.md): the show, how to listen, and ways to work with Brad
+- [Apple Podcasts](https://podcasts.apple.com/us/podcast/id1539460928)
+- [RSS feed](https://feeds.buzzsprout.com/1449706.rss)
+- [Free Comeback Blueprint](https://www.braddavidson.com/comeback)
+- [The Weight Room, $49 first week](https://www.theweightroom.us/week)
+- [My Ikaria, free if approved](https://ikariamethod.com/)
+- [Athlete Blueprint](https://www.braddavidsontraining.com/blueprint)

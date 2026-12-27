@@ -1,0 +1,12 @@
+/home / 301
+/podcast /#episodes 301
+/podcasts /#episodes 301
+/apple https://podcasts.apple.com/us/podcast/id1539460928 302
+/spotify https://open.spotify.com/show/3tqPkyrI7RFomO63JA2n7v 302
+/youtube https://www.youtube.com/@YourUltimateComeback 302
+/blueprint https://www.braddavidson.com/comeback 302
+/pages/* / 301
+/blog / 301
+/blog/* / 301
+/store / 301
+/offers/* / 301
