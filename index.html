@@ -314,7 +314,7 @@ footer .fine{border-top:1px solid #1C2E3E;margin-top:40px;padding-top:22px;font-
 document.getElementById('yr').textContent=new Date().getFullYear();
 (function(){
   var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
-  fetch('/api/episodes').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+  fetch('/api/episodes?v=2').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
     var e=d.episodes||[];if(!e.length)return;
     var L=e[0];
     document.getElementById('latest-title').textContent=L.title;

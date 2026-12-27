@@ -48,7 +48,7 @@ export function parseFeed(xml, limit = 7) {
 
 export async function onRequestGet({ request }) {
   const cache = caches.default;
-  const key = new Request(new URL("/api/episodes", request.url).toString());
+  const key = new Request(new URL("/api/episodes?v=2", request.url).toString());
   const hit = await cache.match(key);
   if (hit) return hit;
   try {
