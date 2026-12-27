@@ -20,6 +20,13 @@ test("parses episodes", () => {
   assert.equal(e[1].summary, "Short.");
 });
 
+test("strips promo lines and builds a link from the audio", () => {
+  const x = `<item><title>EP 9: Test</title><enclosure url="https://www.buzzsprout.com/1/9-test.mp3" type="audio/mpeg"/><description><![CDATA[🎁 Free 7-Day Meal Plan: https://ikariamethod.com/start 💪 The Ikaria Method Membership: https://ikariamethod.com Can the pressure to be healthy backfire? We dig in.]]></description></item>`;
+  const [e] = parseFeed("<rss>" + x + "</rss>");
+  assert.equal(e.link, "https://www.buzzsprout.com/1/9-test");
+  assert.match(e.summary, /^Can the pressure/);
+});
+
 test("page has the key links", () => {
   const html = fs.readFileSync(new URL("../index.html", import.meta.url), "utf8");
   for (const s of ["podcasts.apple.com/us/podcast/id1539460928", "braddavidson.com/comeback", "theweightroom.us/week", "ikariamethod.com", "braddavidsontraining.com/blueprint", "application/ld+json"]) assert.ok(html.includes(s), s);

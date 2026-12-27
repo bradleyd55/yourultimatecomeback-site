@@ -13,6 +13,16 @@ const tag = (xml, name) => {
   return m ? decode(m[1]) : "";
 };
 
+// Drop promo lines (links, emoji-led CTAs) so the card shows what the episode is about.
+const clean = (s) => s
+  .replace(/[^.?!:\p{Extended_Pictographic}]*:\s*https?:\/\/\S+/gu, " ")
+  .split(/\p{Extended_Pictographic}\uFE0F?/u)
+  .map((part) => part.replace(/https?:\/\/\S+/g, "").trim())
+  .filter((part, i, all) => part && !/:\s*$/.test(part) && !(all.length > 1 && part.length < 60 && /^[A-Z][^.?!]*$/.test(part)))
+  .join(" ")
+  .replace(/\s+/g, " ")
+  .trim();
+
 const short = (s, n = 150) => {
   if (s.length <= n) return s;
   const cut = s.slice(0, n);
@@ -28,9 +38,9 @@ export function parseFeed(xml, limit = 7) {
     const d = pub ? new Date(pub) : null;
     return {
       title: tag(it, "title"),
-      link: tag(it, "link"),
+      link: tag(it, "link") || (enc ? enc[1].replace(/&amp;/g, "&").replace(/\.mp3(\?.*)?$/, "") : ""),
       audio: enc ? enc[1].replace(/&amp;/g, "&") : "",
-      summary: short(tag(it, "itunes:summary") || tag(it, "description")),
+      summary: short(clean(tag(it, "itunes:summary") || tag(it, "description"))),
       date: d && !isNaN(d) ? d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "America/Los_Angeles" }) : "",
     };
   }).filter((e) => e.title);
